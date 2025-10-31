@@ -1,6 +1,6 @@
 ## Hi there 👋
 ##hacktoberfest2025
-(https://holopin.me/shreyansjainofficial1lang)](https://holopin.io/@shreyansjainofficial1lang)
+[![An image of @shreyansjainofficial1lang's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shreyansjainofficial1lang)](https://holopin.io/@shreyansjainofficial1lang)
 
 <!--
 **shreyansjainofficial1-lang/shreyansjainofficial1-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
